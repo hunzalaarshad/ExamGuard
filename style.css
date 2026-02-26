@@ -1,0 +1,131 @@
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+}
+
+.exam-area {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    padding-right: 55px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 1.6rem;
+}
+
+h2 {
+    margin: 0 0 14px;
+    font-size: 1.25rem;
+}
+
+#risk-level {
+    font-weight: bold;
+    font-size: 1.4rem;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    transition: all 0.4s;
+}
+
+.safe {
+    background: #28a745;
+}
+
+.warning {
+    background: #fd7e14;
+}
+
+.suspicious {
+    background: #dc3545;
+}
+
+.high-risk {
+    background: #6f42c1;
+}
+
+#risk-score {
+    font-size: 2.1rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 8px 0;
+}
+
+#event-log {
+    height: 240px;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 0.92rem;
+    background: #fdfdfe;
+}
+
+.log-entry {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+.log-entry:last-child {
+    border-bottom: none;
+}
+
+.log-time {
+    color: #888;
+    font-size: 0.82rem;
+    margin-right: 6px;
+}
+
+#exam-timer {
+    font-size: 2.8rem;
+    font-weight: bold;
+    text-align: center;
+    color: #2c3e50;
+    margin: 10px 0;
+}
+
+textarea {
+    width: 100%;
+    min-height: 240px;
+    padding: 14px;
+    font-size: 1.05rem;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+ 

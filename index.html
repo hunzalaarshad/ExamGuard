@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Exam - Proctoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="exam-area">
+    <h1>Online Exam - Subject</h1>
+    
+    <div class="label">Exam Timer (60 minutes)</div>
+    <div id="exam-timer">60:00</div>
+
+    <div class="label" style="margin-top: 28px;">Your Answer</div>
+    <textarea id="answer" placeholder="Start typing your answer here..."></textarea>
+  </div>
+
+  <div class="sidebar">
+    <div class="card">
+      <h2>Proctoring Status</h2>
+      <div id="risk-level" class="safe">Safe</div>
+      <div id="risk-score">0</div>
+    </div>
+
+    <div class="card">
+      <h2>Recent Events (last 10)</h2>
+      <div id="event-log"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
